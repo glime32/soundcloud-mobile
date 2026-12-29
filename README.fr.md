@@ -30,6 +30,8 @@ J'écoute SoundCloud sur mon téléphone (Galaxy A54, navigateur Titanium) en mo
 
 ## Installation
 
+**Télécharger :** [dernière version](https://github.com/glime32/soundcloud-mobile/releases/latest), prêt à servir.
+
 1. Installer [Stylus](https://github.com/openstyles/stylus) et [Tampermonkey](https://www.tampermonkey.net/) (ou Violentmonkey).
 2. Cliquer sur [le style](https://raw.githubusercontent.com/glime32/soundcloud-mobile/main/soundcloud-mobile.user.css) puis sur [le script](https://raw.githubusercontent.com/glime32/soundcloud-mobile/main/soundcloud-mobile.user.js), et confirmer l'installation.
 3. Ouvrir soundcloud.com en mode « site pour ordinateur ».

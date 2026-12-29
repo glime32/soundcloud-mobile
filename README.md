@@ -28,6 +28,8 @@ The desktop site is unusable with a finger (everything is tiny). This style + us
 
 ## Install
 
+**Download:** [latest release](https://github.com/glime32/soundcloud-mobile/releases/latest), ready to use.
+
 1. Install [Stylus](https://github.com/openstyles/stylus) and [Tampermonkey](https://www.tampermonkey.net/) (or Violentmonkey).
 2. Click [the style](https://raw.githubusercontent.com/glime32/soundcloud-mobile/main/soundcloud-mobile.user.css) and [the script](https://raw.githubusercontent.com/glime32/soundcloud-mobile/main/soundcloud-mobile.user.js), confirm.
 3. Open soundcloud.com in "desktop site" mode.
